@@ -1,169 +1,640 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ชลรัตร ทองอยู่เลิศ | Portfolio</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap');
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#18324b">
+    <title>Resume | Chonrawat Thongyoolert</title>
 
-    body {
-      font-family: "Prompt", sans-serif;
-      background: linear-gradient(135deg, #b3e5fc, #f8bbd0);
-      text-align: center;
-      margin: 0;
-      padding: 0;
-      color: #333;
-    }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    .card {
-      background: #ffffffcc;
-      width: 85%;
-      max-width: 850px;
-      margin: 2rem auto;
-      padding: 2.5rem;
-      border-radius: 25px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-      backdrop-filter: blur(6px);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
+    <style>
+        :root {
+            --navy: #18324b;
+            --blue: #28718a;
+            --ink: #243447;
+            --muted: #68788a;
+            --line: #dce4eb;
+            --soft: #f3f6f8;
+        }
 
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
-    }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    img {
-      width: 280px;
-      border-radius: 20px;
-      display: block;
-      margin: 0 auto 1.5rem;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-    }
+        body {
+            background: #e8edf2;
+            color: var(--ink);
+            font-family: 'IBM Plex Sans Thai', sans-serif;
+            padding: 25px;
+        }
 
-    h1 {
-      color: #1a237e;
-      font-size: 2rem;
-      margin-bottom: 0.3rem;
-    }
+        .resume {
+            width: 210mm;
+            min-height: 297mm;
+            max-width: 100%;
+            margin: auto;
+            background: white;
+            box-shadow: 0 12px 42px #132b4026;
+            overflow: hidden;
+            position: relative;
+        }
 
-    p {
-      font-size: 1.05rem;
-      line-height: 1.6;
-    }
+        /* Header */
+        .top-bar {
+            height: 12mm;
+            background: var(--navy);
+            color: white;
+            padding: 0 16mm;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-family: 'Prompt', sans-serif;
+            font-size: 9px;
+            letter-spacing: 1.5px;
+        }
 
-    h2 {
-      color: #00695c;
-      background-color: #e0f7fa;
-      padding: 0.5rem 1rem;
-      border-radius: 10px;
-      margin: 2rem auto 1rem;
-      width: fit-content;
-      text-align: center;
-    }
+        .hero {
+            padding: 10mm 16mm 8mm;
+            display: grid;
+            grid-template-columns: 1fr 34mm;
+            gap: 10mm;
+            align-items: center;
+        }
 
-    ul {
-      text-align: left;
-      margin: 0 auto 1rem;
-      padding: 0;
-      max-width: 600px;
-      font-size: 1rem;
-      line-height: 1.8;
-    }
+        .kicker {
+            font-family: 'Prompt', sans-serif;
+            font-size: 8px;
+            color: var(--blue);
+            letter-spacing: 2px;
+            margin-bottom: 3mm;
+        }
 
-    a {
-      color: #0288d1;
-      text-decoration: none;
-      font-weight: 600;
-    }
+        h1 {
+            font-family: 'Prompt', sans-serif;
+            font-size: 25px;
+            color: var(--navy);
+            margin-bottom: 2mm;
+        }
 
-    a:hover {
-      color: #d81b60;
-      text-decoration: underline;
-    }
+        .english-name {
+            font-family: 'Prompt', sans-serif;
+            font-size: 10px;
+            color: var(--muted);
+            margin-bottom: 3mm;
+        }
 
-    .link-group a {
-      margin: 0 10px;
-      background: #bbdefb;
-      padding: 6px 12px;
-      border-radius: 10px;
-      transition: 0.2s;
-    }
+        .role {
+            font-size: 10px;
+            font-weight: 600;
+            color: var(--blue);
+            margin-bottom: 3mm;
+        }
 
-    .link-group a:hover {
-      background: #f48fb1;
-      color: white;
-    }
+        .intro {
+            font-size: 9px;
+            line-height: 1.7;
+            color: #58697a;
+        }
 
-    .emoji {
-      font-size: 1.3rem;
-    }
-  </style>
+        .profile-image {
+            width: 32mm;
+            height: 38mm;
+            object-fit: cover;
+            border: 1px solid var(--line);
+            padding: 1mm;
+            border-radius: 2mm;
+        }
+
+        .divider {
+            height: 1px;
+            background: var(--line);
+            margin: 0 16mm;
+        }
+
+        /* Main layout */
+        .columns {
+            display: grid;
+            grid-template-columns: 66mm 1fr;
+            gap: 9mm;
+            padding: 7mm 16mm 0;
+        }
+
+        .sidebar {
+            padding-right: 7mm;
+            border-right: 1px solid var(--line);
+        }
+
+        section {
+            margin-bottom: 5mm;
+            break-inside: avoid;
+        }
+
+        h2 {
+            font-family: 'Prompt', sans-serif;
+            font-size: 10px;
+            color: var(--navy);
+            margin-bottom: 3mm;
+            display: flex;
+            align-items: center;
+            gap: 2mm;
+        }
+
+        h2::before {
+            content: "";
+            width: 3px;
+            height: 13px;
+            background: var(--blue);
+            border-radius: 2px;
+        }
+
+        p, li {
+            font-size: 8.8px;
+            line-height: 1.55;
+        }
+
+        ul {
+            padding-left: 4mm;
+        }
+
+        li {
+            margin-bottom: 1mm;
+        }
+
+        a {
+            color: var(--blue);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact */
+        .contact {
+            font-size: 8.4px;
+            line-height: 1.7;
+            margin-bottom: 1mm;
+            overflow-wrap: anywhere;
+        }
+
+        .contact strong {
+            display: inline-block;
+            width: 7mm;
+            color: var(--blue);
+            font-family: 'Prompt', sans-serif;
+            font-size: 8px;
+        }
+
+        /* Skills */
+        .skill-label {
+            font-size: 8px;
+            font-weight: 700;
+            color: #526579;
+            margin: 2mm 0 1.5mm;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2mm;
+        }
+
+        .tag {
+            font-size: 7.6px;
+            background: var(--soft);
+            border: 1px solid #e1e8ee;
+            padding: 1mm 2mm;
+            border-radius: 1mm;
+            color: #345067;
+        }
+
+        /* Education and project */
+        .item {
+            margin-bottom: 3.5mm;
+            break-inside: avoid;
+        }
+
+        .item strong {
+            font-size: 9.2px;
+            color: #263b50;
+        }
+
+        .meta {
+            font-size: 8px;
+            color: var(--muted);
+            margin-top: .5mm;
+        }
+
+        .item p {
+            margin-top: 1mm;
+            color: #526274;
+        }
+
+        /* QR Code */
+        .qr-box {
+            display: flex;
+            align-items: center;
+            gap: 3mm;
+            padding: 2.5mm;
+            border: 1px solid var(--line);
+            border-radius: 2mm;
+        }
+
+        .qr-code {
+            width: 20mm;
+            height: 20mm;
+            object-fit: contain;
+        }
+
+        .qr-text {
+            font-size: 7.5px;
+            line-height: 1.5;
+            color: var(--muted);
+            overflow-wrap: anywhere;
+        }
+
+        .qr-text strong {
+            display: block;
+            color: var(--navy);
+            font-size: 8.5px;
+        }
+
+        .pill {
+            display: inline-block;
+            background: #edf4f7;
+            color: var(--blue);
+            font-size: 7.8px;
+            padding: 1mm 2mm;
+            margin: 1mm 1mm 0 0;
+            border-radius: 1mm;
+        }
+
+        /* Footer */
+        .footer {
+            position: absolute;
+            bottom: 7mm;
+            left: 16mm;
+            right: 16mm;
+            border-top: 1px solid var(--line);
+            padding-top: 2mm;
+            display: flex;
+            justify-content: space-between;
+            font-family: 'Prompt', sans-serif;
+            font-size: 7px;
+            color: #94a0ab;
+        }
+
+        .print-button {
+            display: block;
+            margin: 18px auto;
+            background: var(--navy);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 11px 20px;
+            font-family: 'IBM Plex Sans Thai', sans-serif;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .print-button:hover {
+            background: var(--blue);
+        }
+
+        /* Print */
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+
+            .resume {
+                width: 210mm;
+                height: 297mm;
+                box-shadow: none;
+            }
+
+            .print-button {
+                display: none;
+            }
+
+            a {
+                color: var(--blue);
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 700px) {
+            body {
+                padding: 0;
+            }
+
+            .resume {
+                width: 100%;
+                min-height: 100vh;
+                padding-bottom: 65px;
+            }
+
+            .top-bar {
+                padding: 0 7mm;
+                height: 42px;
+            }
+
+            .hero {
+                padding: 7mm;
+                grid-template-columns: 1fr 26mm;
+                gap: 4mm;
+            }
+
+            .profile-image {
+                width: 25mm;
+                height: 31mm;
+            }
+
+            h1 {
+                font-size: 21px;
+            }
+
+            .columns {
+                padding: 6mm 7mm;
+                grid-template-columns: 1fr;
+                gap: 4mm;
+            }
+
+            .sidebar {
+                border-right: none;
+                border-bottom: 1px solid var(--line);
+                padding: 0 0 4mm;
+            }
+
+            .footer {
+                left: 7mm;
+                right: 7mm;
+                bottom: 5mm;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-  <div class="card">
-    <img src="data:image/jpeg;base64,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 alt="Profile Image">
-    <h1>ชลรวัตร ทองอยู่เลิศ</h1>
-    <p>อายุ 20 ปี | ชอบเล่นเกม 🎮</p>
+<div class="resume">
 
-    <div class="link-group">
-      <a href="https://www.youtube.com/@amonkung555">YouTube</a>
-      <a href="https://github.com/amonkung">GitHub</a>
-      <h2>กำลังพัฒนา</h2>
-      <a href="https://isekaicardgame.netlify.app/">การ์ดเกม MYTHOS GATE</a>
+    <div class="top-bar">
+        <span>CURRICULUM VITAE</span>
+        <span>INFORMATION TECHNOLOGY · 2026</span>
     </div>
-  </div>
 
-  <div class="card">
-    <h2>🌟 ส่วนแนะนำตัว (Introduction / Profile)</h2>
-    <ul>
-      <li><b>ชื่อ:</b> ชลรวัตร ทองอยู่เลิศ (Chonrawat Thongyoolert)</li>
-      <li><b>สถานะ:</b> นักศึกษาปี 2</li>
-      <li><b>คณะวิทยาศาสตร์:</b> สาขาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี</li>
-      <li><b>ความสนใจ:</b> AI, Web Development, Programming</li>
-    </ul>
+    <!-- PROFILE -->
+    <header class="hero">
 
-    <h2>💻 ทักษะ (Skills)</h2>
-    <ul>
-      <li><b>Programming:</b> Python, Java, HTML/CSS, JavaScript, C</li>
-      <li><b>AI & Data:</b> TensorFlow, scikit-learn, Power BI, SQL</li>
-      <li><b>Tools:</b> Git, VS Code, Figma</li>
-      <li><b>Soft Skills:</b> การสื่อสาร, การทำงานเป็นทีม, การแก้ปัญหา</li>
-    </ul>
+        <div>
+            <div class="kicker">RESUME / PROFILE</div>
 
-    <h2>🚀 ผลงานที่ผ่านมา (Projects / Portfolio)</h2>
-    <ul>
-      <li>🌐 สร้างเว็บไซต์ส่วนตัว</li>
-      <li> open house ที่โรงเรียน</li>
-      <li>🔗 <a href="https://github.com/amonkung/yorn-is-kai">ดูโค้ดบน GitHub</a></li>
-    </ul>
+            <h1>ชลรวัตร ทองอยู่เลิศ</h1>
 
-    <h2>🎓 การศึกษา (Education)</h2>
-    <p>คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ<br>
-      โรงเรียนเล็กโกเมศอนุศรณ์<br>
-      โรงเรียนราชวินิตบางเขน<br>
-      โรงเรียนอุดรพิชัยรักษ์พิทยา<br>
-      มหาวิทยาลัยราชภัฏอุดรธานี (2567–ปัจจุบัน)</p>
+            <div class="english-name">
+                CHONRAWAT THONGYOOLERT
+            </div>
 
-    <h2>🏅 กิจกรรมและผลงานอื่น ๆ (Activities / Achievements)</h2>
-    <ul>
-      <li>ผู้เข้าร่วมอบรม “Network”</li>
-      <li>แข่งอาโอวี”</li>
-      <li>แข่งการ์ด”</li>
-      <li>แข่งสร้างแมพมายคราฟ”</li>
-    </ul>
+            <div class="role">
+                นักศึกษาสาขาเทคโนโลยีสารสนเทศ · ชั้นปีที่ 3
+            </div>
 
-    <h2>📞 ติดต่อ (Contact)</h2>
-    <ul>
-      <li>Email: <a href="mailto:amonkikuio@gmail.com">amonkikuio@gmail.com</a></li>
-      <li>GitHub: <a href="https://github.com/amonkung">amonkung</a></li>
-      <li>Facebook: <a href="https://www.facebook.com/amonkung.tohighway/">amonkung tohighway</a></li>
-    </ul>
+            <p class="intro">
+                นักศึกษาด้านเทคโนโลยีสารสนเทศที่สนใจการพัฒนาซอฟต์แวร์
+                การเขียนโปรแกรม และเทคโนโลยี AI มีประสบการณ์ทำโปรเจกต์
+                จากการเรียนและการลงมือพัฒนาด้วยตนเอง
+                พร้อมเรียนรู้และต่อยอดทักษะเพื่อสร้างผลงานที่ใช้งานได้จริง
+            </p>
+        </div>
 
-    <h2>💡 องค์ประกอบเสริม (Career Interest)</h2>
-    <p>สนใจทำงานด้าน AI Engineer, Web Developer, Codingและ พัฒนาเกมหรือสร้างเกม ในอนาคต</p>
-  </div>
+        <!-- เปลี่ยนชื่อไฟล์รูปให้ตรงกับไฟล์ใน GitHub -->
+        <img
+            class="profile-image"
+            src="profile.jpg"
+            alt="Profile Picture"
+        >
+
+    </header>
+
+    <div class="divider"></div>
+
+    <main class="columns">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <section>
+                <h2>ข้อมูลติดต่อ</h2>
+
+                <div class="contact">
+                    <strong>MAIL</strong>
+                    amonkikuio@gmail.com
+                </div>
+
+                <div class="contact">
+                    <strong>GIT</strong>
+                    <a href="https://github.com/amonkung" target="_blank">
+                        github.com/amonkung
+                    </a>
+                </div>
+
+                <div class="contact">
+                    <strong>FB</strong>
+                    <a href="https://www.facebook.com/amonkung.tohighway/"
+                       target="_blank">
+                        Facebook Profile
+                    </a>
+                </div>
+            </section>
+
+            <section>
+                <h2>ทักษะทางเทคนิค</h2>
+
+                <div class="skill-label">Programming</div>
+
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Java</span>
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">C</span>
+                </div>
+
+                <div class="skill-label">AI &amp; Data</div>
+
+                <div class="tags">
+                    <span class="tag">TensorFlow</span>
+                    <span class="tag">scikit-learn</span>
+                    <span class="tag">Power BI</span>
+                    <span class="tag">SQL</span>
+                </div>
+
+                <div class="skill-label">Tools</div>
+
+                <div class="tags">
+                    <span class="tag">Git</span>
+                    <span class="tag">VS Code</span>
+                    <span class="tag">Figma</span>
+                </div>
+            </section>
+
+            <section>
+                <h2>ทักษะทั่วไป</h2>
+
+                <ul>
+                    <li>การสื่อสารและทำงานเป็นทีม</li>
+                    <li>การแก้ไขปัญหา</li>
+                    <li>การเรียนรู้ด้วยตนเอง</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>ความสนใจในสายงาน</h2>
+
+                <span class="pill">AI Engineer</span>
+                <span class="pill">Web Developer</span>
+                <span class="pill">Game Developer</span>
+            </section>
+
+            <section>
+                <h2>GitHub Repository</h2>
+
+                <div class="qr-box">
+
+                    <img
+                        class="qr-code"
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fgithub.com%2Famonkung%2Fyorn-is-kai"
+                        alt="GitHub QR Code"
+                    >
+
+                    <div class="qr-text">
+                        <strong>สแกนเพื่อเข้าชมผลงาน</strong>
+                        github.com/amonkung/yorn-is-kai
+                    </div>
+
+                </div>
+            </section>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <div class="content">
+
+            <section>
+                <h2>ประวัติการศึกษา</h2>
+
+                <div class="item">
+                    <strong>มหาวิทยาลัยราชภัฏอุดรธานี</strong>
+
+                    <div class="meta">
+                        คณะวิทยาศาสตร์ · สาขาเทคโนโลยีสารสนเทศ
+                    </div>
+
+                    <div class="meta">
+                        พ.ศ. 2567 – ปัจจุบัน · ชั้นปีที่ 3
+                    </div>
+                </div>
+
+                <div class="item">
+                    <strong>ประวัติการศึกษาก่อนระดับมหาวิทยาลัย</strong>
+
+                    <div class="meta">
+                        โรงเรียนอุดรพิชัยรักษ์พิทยา
+                    </div>
+
+                    <div class="meta">
+                        โรงเรียนราชวินิตบางเขน
+                    </div>
+
+                    <div class="meta">
+                        โรงเรียนเล็กโกเมศอนุศรณ์
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>กิจกรรมและประสบการณ์</h2>
+
+                <div class="item">
+                    <strong>กิจกรรมและการแข่งขัน</strong>
+
+                    <ul>
+                        <li>เข้าร่วมอบรมเกี่ยวกับระบบเครือข่าย (Network)</li>
+                        <li>เข้าร่วมกิจกรรม Open House</li>
+                        <li>เข้าร่วมการแข่งขันเกม Arena of Valor (AoV)</li>
+                        <li>เข้าร่วมการแข่งขันการ์ดเกม</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>ผลงานและโปรเจกต์</h2>
+
+                <div class="item">
+                    <strong>Personal Website</strong>
+
+                    <p>
+                        พัฒนาเว็บไซต์ส่วนตัวเพื่อรวบรวมข้อมูลแนะนำตัว
+                        ทักษะ และผลงาน โดยใช้ HTML และ CSS
+                    </p>
+                </div>
+
+                <div class="item">
+                    <strong>GitHub Project</strong>
+
+                    <p>
+                        รวบรวมตัวอย่างโค้ดและโปรเจกต์ที่พัฒนาด้วยตนเอง
+                        สามารถเข้าชม Repository ผ่าน QR Code
+                        หรือ URL ในแถบด้านซ้าย
+                    </p>
+
+                    <a href="https://github.com/amonkung/yorn-is-kai"
+                       target="_blank">
+                        github.com/amonkung/yorn-is-kai
+                    </a>
+                </div>
+            </section>
+
+            <section>
+                <h2>เป้าหมายในการทำงาน</h2>
+
+                <p>
+                    มุ่งพัฒนาความรู้และทักษะด้านเทคโนโลยีสารสนเทศ
+                    เรียนรู้การทำงานจริง และนำความรู้ด้านการเขียนโปรแกรม
+                    ไปสร้างสรรค์ซอฟต์แวร์ที่มีประโยชน์
+                    โดยสนใจเติบโตในสายงาน AI, Web และ Game Development
+                </p>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <span>CHONRAWAT THONGYOOLERT</span>
+        <span>UDON THANI RAJABHAT UNIVERSITY</span>
+    </footer>
+
+</div>
+
+<button class="print-button" onclick="window.print()">
+    พิมพ์ / บันทึกเป็น PDF
+</button>
 
 </body>
 </html>
