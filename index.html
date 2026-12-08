@@ -2,639 +2,494 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#18324b">
-    <title>Resume | Chonrawat Thongyoolert</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | ชลรวัตร ทองอยู่เลิศ</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <style>
-        :root {
-            --navy: #18324b;
-            --blue: #28718a;
-            --ink: #243447;
-            --muted: #68788a;
-            --line: #dce4eb;
-            --soft: #f3f6f8;
-        }
+  <style>
+    :root {
+      --navy: #14243a;
+      --blue: #2463a6;
+      --pale: #eaf1f8;
+      --ink: #263445;
+      --muted: #667587;
+      --line: #d9e1e9;
+    }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+    * {
+      box-sizing: border-box;
+    }
 
-        body {
-            background: #e8edf2;
-            color: var(--ink);
-            font-family: 'IBM Plex Sans Thai', sans-serif;
-            padding: 25px;
-        }
+    body {
+      margin: 0;
+      padding: 28px 12px;
+      background: #edf1f5;
+      color: var(--ink);
+      font-family: "Prompt", sans-serif;
+      font-size: 13px;
+      line-height: 1.65;
+    }
 
-        .resume {
-            width: 210mm;
-            min-height: 297mm;
-            max-width: 100%;
-            margin: auto;
-            background: white;
-            box-shadow: 0 12px 42px #132b4026;
-            overflow: hidden;
-            position: relative;
-        }
+    .resume {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: #fff;
+      display: grid;
+      grid-template-columns: 66mm 1fr;
+      box-shadow: 0 12px 36px rgba(20,36,58,.14);
+    }
 
-        /* Header */
-        .top-bar {
-            height: 12mm;
-            background: var(--navy);
-            color: white;
-            padding: 0 16mm;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-family: 'Prompt', sans-serif;
-            font-size: 9px;
-            letter-spacing: 1.5px;
-        }
+    /* SIDEBAR */
+    .sidebar {
+      background: var(--navy);
+      color: #fff;
+      padding: 27px 20px;
+    }
 
-        .hero {
-            padding: 10mm 16mm 8mm;
-            display: grid;
-            grid-template-columns: 1fr 34mm;
-            gap: 10mm;
-            align-items: center;
-        }
+    .photo-wrap {
+      width: 145px;
+      height: 165px;
+      margin: 0 auto 18px;
+      overflow: hidden;
+      border: 4px solid rgba(255,255,255,.9);
+      border-radius: 12px;
+      background: #dce5ef;
+    }
 
-        .kicker {
-            font-family: 'Prompt', sans-serif;
-            font-size: 8px;
-            color: var(--blue);
-            letter-spacing: 2px;
-            margin-bottom: 3mm;
-        }
+    .photo-wrap img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
 
-        h1 {
-            font-family: 'Prompt', sans-serif;
-            font-size: 25px;
-            color: var(--navy);
-            margin-bottom: 2mm;
-        }
+    .name-small {
+      text-align: center;
+      margin-bottom: 22px;
+    }
 
-        .english-name {
-            font-family: 'Prompt', sans-serif;
-            font-size: 10px;
-            color: var(--muted);
-            margin-bottom: 3mm;
-        }
+    .name-small h1 {
+      font-size: 19px;
+      line-height: 1.4;
+      margin: 0 0 5px;
+      color: #fff;
+    }
 
-        .role {
-            font-size: 10px;
-            font-weight: 600;
-            color: var(--blue);
-            margin-bottom: 3mm;
-        }
+    .name-small p {
+      margin: 0;
+      color: #cbd8e6;
+      font-size: 11px;
+    }
 
-        .intro {
-            font-size: 9px;
-            line-height: 1.7;
-            color: #58697a;
-        }
+    .side-section {
+      margin-top: 22px;
+    }
 
-        .profile-image {
-            width: 32mm;
-            height: 38mm;
-            object-fit: cover;
-            border: 1px solid var(--line);
-            padding: 1mm;
-            border-radius: 2mm;
-        }
+    .side-section h2 {
+      color: #fff;
+      font-size: 13px;
+      letter-spacing: .4px;
+      border-bottom: 1px solid rgba(255,255,255,.35);
+      padding-bottom: 6px;
+      margin: 0 0 10px;
+    }
 
-        .divider {
-            height: 1px;
-            background: var(--line);
-            margin: 0 16mm;
-        }
+    .side-section p,
+    .side-section li {
+      color: #e1e9f1;
+      font-size: 11px;
+      overflow-wrap: anywhere;
+    }
 
-        /* Main layout */
-        .columns {
-            display: grid;
-            grid-template-columns: 66mm 1fr;
-            gap: 9mm;
-            padding: 7mm 16mm 0;
-        }
+    .side-section p {
+      margin: 5px 0;
+    }
 
-        .sidebar {
-            padding-right: 7mm;
-            border-right: 1px solid var(--line);
-        }
+    .side-section ul {
+      margin: 0;
+      padding-left: 17px;
+    }
 
-        section {
-            margin-bottom: 5mm;
-            break-inside: avoid;
-        }
+    .side-section li {
+      margin: 3px 0;
+    }
 
-        h2 {
-            font-family: 'Prompt', sans-serif;
-            font-size: 10px;
-            color: var(--navy);
-            margin-bottom: 3mm;
-            display: flex;
-            align-items: center;
-            gap: 2mm;
-        }
+    .side-section a {
+      color: #b9dcff;
+      text-decoration: none;
+    }
 
-        h2::before {
-            content: "";
-            width: 3px;
-            height: 13px;
-            background: var(--blue);
-            border-radius: 2px;
-        }
+    .qr {
+      display: block;
+      width: 112px;
+      height: 112px;
+      padding: 6px;
+      margin: 10px auto 5px;
+      background: white;
+      border-radius: 7px;
+    }
 
-        p, li {
-            font-size: 8.8px;
-            line-height: 1.55;
-        }
+    .qr-caption {
+      text-align: center;
+      font-size: 10px !important;
+    }
 
-        ul {
-            padding-left: 4mm;
-        }
+    /* MAIN CONTENT */
+    .content {
+      padding: 31px 30px 25px;
+    }
 
-        li {
-            margin-bottom: 1mm;
-        }
+    .topline {
+      border-bottom: 3px solid var(--blue);
+      padding-bottom: 13px;
+      margin-bottom: 20px;
+    }
 
-        a {
-            color: var(--blue);
-            text-decoration: none;
-            overflow-wrap: anywhere;
-        }
+    .topline h2 {
+      color: var(--navy);
+      font-size: 24px;
+      margin: 0;
+      line-height: 1.35;
+    }
 
-        a:hover {
-            text-decoration: underline;
-        }
+    .topline p {
+      margin: 5px 0 0;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 500;
+    }
 
-        /* Contact */
-        .contact {
-            font-size: 8.4px;
-            line-height: 1.7;
-            margin-bottom: 1mm;
-            overflow-wrap: anywhere;
-        }
+    .section {
+      margin: 0 0 18px;
+    }
 
-        .contact strong {
-            display: inline-block;
-            width: 7mm;
-            color: var(--blue);
-            font-family: 'Prompt', sans-serif;
-            font-size: 8px;
-        }
+    .section h3 {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--navy);
+      font-size: 15px;
+      margin: 0 0 9px;
+    }
 
-        /* Skills */
-        .skill-label {
-            font-size: 8px;
-            font-weight: 700;
-            color: #526579;
-            margin: 2mm 0 1.5mm;
-        }
+    .section h3::before {
+      content: "";
+      width: 5px;
+      height: 18px;
+      border-radius: 4px;
+      background: var(--blue);
+      display: inline-block;
+    }
 
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1.2mm;
-        }
+    .section p {
+      margin: 0 0 7px;
+    }
 
-        .tag {
-            font-size: 7.6px;
-            background: var(--soft);
-            border: 1px solid #e1e8ee;
-            padding: 1mm 2mm;
-            border-radius: 1mm;
-            color: #345067;
-        }
+    .item {
+      margin-bottom: 11px;
+    }
 
-        /* Education and project */
-        .item {
-            margin-bottom: 3.5mm;
-            break-inside: avoid;
-        }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+    }
 
-        .item strong {
-            font-size: 9.2px;
-            color: #263b50;
-        }
+    .item-head strong {
+      color: #1e3550;
+      font-size: 12.5px;
+    }
 
-        .meta {
-            font-size: 8px;
-            color: var(--muted);
-            margin-top: .5mm;
-        }
+    .date {
+      color: var(--muted);
+      font-size: 10.5px;
+      white-space: nowrap;
+    }
 
-        .item p {
-            margin-top: 1mm;
-            color: #526274;
-        }
+    .sub {
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 1px;
+    }
 
-        /* QR Code */
-        .qr-box {
-            display: flex;
-            align-items: center;
-            gap: 3mm;
-            padding: 2.5mm;
-            border: 1px solid var(--line);
-            border-radius: 2mm;
-        }
+    .section ul {
+      margin: 5px 0 0;
+      padding-left: 18px;
+    }
 
-        .qr-code {
-            width: 20mm;
-            height: 20mm;
-            object-fit: contain;
-        }
+    .section li {
+      margin: 3px 0;
+    }
 
-        .qr-text {
-            font-size: 7.5px;
-            line-height: 1.5;
-            color: var(--muted);
-            overflow-wrap: anywhere;
-        }
+    .tagline {
+      background: var(--pale);
+      border-left: 3px solid var(--blue);
+      padding: 10px 12px;
+      border-radius: 0 7px 7px 0;
+    }
 
-        .qr-text strong {
-            display: block;
-            color: var(--navy);
-            font-size: 8.5px;
-        }
+    .project-link {
+      color: var(--blue);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
 
-        .pill {
-            display: inline-block;
-            background: #edf4f7;
-            color: var(--blue);
-            font-size: 7.8px;
-            padding: 1mm 2mm;
-            margin: 1mm 1mm 0 0;
-            border-radius: 1mm;
-        }
+    /* MOBILE */
+    @media (max-width: 760px) {
+      body {
+        padding: 0;
+      }
 
-        /* Footer */
-        .footer {
-            position: absolute;
-            bottom: 7mm;
-            left: 16mm;
-            right: 16mm;
-            border-top: 1px solid var(--line);
-            padding-top: 2mm;
-            display: flex;
-            justify-content: space-between;
-            font-family: 'Prompt', sans-serif;
-            font-size: 7px;
-            color: #94a0ab;
-        }
+      .resume {
+        width: 100%;
+        min-height: 0;
+        grid-template-columns: 1fr;
+      }
 
-        .print-button {
-            display: block;
-            margin: 18px auto;
-            background: var(--navy);
-            color: white;
-            border: none;
-            border-radius: 5px;
-            padding: 11px 20px;
-            font-family: 'IBM Plex Sans Thai', sans-serif;
-            font-size: 13px;
-            cursor: pointer;
-        }
+      .sidebar {
+        padding: 24px;
+      }
 
-        .print-button:hover {
-            background: var(--blue);
-        }
+      .content {
+        padding: 25px 22px;
+      }
+    }
 
-        /* Print */
-        @page {
-            size: A4;
-            margin: 0;
-        }
+    /* PRINT A4 */
+    @page {
+      size: A4;
+      margin: 0;
+    }
 
-        @media print {
-            body {
-                padding: 0;
-                background: white;
-            }
+    @media print {
+      body {
+        padding: 0;
+        background: white;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
 
-            .resume {
-                width: 210mm;
-                height: 297mm;
-                box-shadow: none;
-            }
+      .resume {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        box-shadow: none;
+      }
 
-            .print-button {
-                display: none;
-            }
-
-            a {
-                color: var(--blue);
-            }
-        }
-
-        /* Mobile */
-        @media (max-width: 700px) {
-            body {
-                padding: 0;
-            }
-
-            .resume {
-                width: 100%;
-                min-height: 100vh;
-                padding-bottom: 65px;
-            }
-
-            .top-bar {
-                padding: 0 7mm;
-                height: 42px;
-            }
-
-            .hero {
-                padding: 7mm;
-                grid-template-columns: 1fr 26mm;
-                gap: 4mm;
-            }
-
-            .profile-image {
-                width: 25mm;
-                height: 31mm;
-            }
-
-            h1 {
-                font-size: 21px;
-            }
-
-            .columns {
-                padding: 6mm 7mm;
-                grid-template-columns: 1fr;
-                gap: 4mm;
-            }
-
-            .sidebar {
-                border-right: none;
-                border-bottom: 1px solid var(--line);
-                padding: 0 0 4mm;
-            }
-
-            .footer {
-                left: 7mm;
-                right: 7mm;
-                bottom: 5mm;
-            }
-        }
-    </style>
+      .sidebar {
+        min-height: 297mm;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="resume">
+  <main class="resume">
 
-    <div class="top-bar">
-        <span>CURRICULUM VITAE</span>
-        <span>INFORMATION TECHNOLOGY · 2026</span>
-    </div>
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
 
-    <!-- PROFILE -->
-    <header class="hero">
+      <!-- รูปโปรไฟล์ -->
+      <div class="photo-wrap">
+        <img src="1.png" alt="รูปถ่าย ชลรวัตร ทองอยู่เลิศ">
+      </div>
 
-        <div>
-            <div class="kicker">RESUME / PROFILE</div>
+      <div class="name-small">
+        <h1>ชลรวัตร ทองอยู่เลิศ</h1>
+        <p>Chonrawat Thongyoolert</p>
+        <p>นักศึกษาสาขาเทคโนโลยีสารสนเทศ</p>
+      </div>
 
-            <h1>ชลรวัตร ทองอยู่เลิศ</h1>
+      <!-- CONTACT -->
+      <section class="side-section">
+        <h2>CONTACT</h2>
 
-            <div class="english-name">
-                CHONRAWAT THONGYOOLERT
-            </div>
+        <p>✉
+          <a href="mailto:amonkikuio@gmail.com">
+            amonkikuio@gmail.com
+          </a>
+        </p>
 
-            <div class="role">
-                นักศึกษาสาขาเทคโนโลยีสารสนเทศ · ชั้นปีที่ 3
-            </div>
+        <p>⌘
+          <a href="https://github.com/amonkung" target="_blank">
+            github.com/amonkung
+          </a>
+        </p>
 
-            <p class="intro">
-                นักศึกษาด้านเทคโนโลยีสารสนเทศที่สนใจการพัฒนาซอฟต์แวร์
-                การเขียนโปรแกรม และเทคโนโลยี AI มีประสบการณ์ทำโปรเจกต์
-                จากการเรียนและการลงมือพัฒนาด้วยตนเอง
-                พร้อมเรียนรู้และต่อยอดทักษะเพื่อสร้างผลงานที่ใช้งานได้จริง
-            </p>
+        <p>f
+          <a href="https://www.facebook.com/amonkung.tohighway/" target="_blank">
+            Facebook
+          </a>
+        </p>
+      </section>
+
+      <!-- TECHNICAL SKILLS -->
+      <section class="side-section">
+        <h2>TECHNICAL SKILLS</h2>
+
+        <ul>
+          <li>Python, Java, C</li>
+          <li>HTML, CSS, JavaScript</li>
+          <li>SQL และการจัดการฐานข้อมูล</li>
+          <li>TensorFlow, scikit-learn</li>
+          <li>Power BI</li>
+          <li>Git, VS Code, Figma</li>
+        </ul>
+      </section>
+
+      <!-- SOFT SKILLS -->
+      <section class="side-section">
+        <h2>SOFT SKILLS</h2>
+
+        <ul>
+          <li>การสื่อสารและทำงานเป็นทีม</li>
+          <li>การแก้ไขปัญหา</li>
+          <li>การเรียนรู้ด้วยตนเอง</li>
+          <li>ความคิดสร้างสรรค์</li>
+        </ul>
+      </section>
+
+      <!-- INTEREST -->
+      <section class="side-section">
+        <h2>AREAS OF INTEREST</h2>
+
+        <ul>
+          <li>AI Engineer</li>
+          <li>Web Developer</li>
+          <li>Game Developer</li>
+        </ul>
+      </section>
+
+      <!-- GITHUB QR -->
+      <section class="side-section">
+        <h2>GITHUB PROJECT</h2>
+
+        <a href="https://github.com/amonkung/yorn-is-kai" target="_blank">
+          <img
+            class="qr"
+            src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;data=https%3A%2F%2Fgithub.com%2Famonkung%2Fyorn-is-kai"
+            alt="QR Code GitHub Project">
+        </a>
+
+        <p class="qr-caption">
+          สแกนเพื่อดูผลงานบน GitHub
+        </p>
+      </section>
+
+    </aside>
+
+    <!-- RIGHT CONTENT -->
+    <section class="content">
+
+      <header class="topline">
+        <h2>RESUME</h2>
+        <p>INFORMATION TECHNOLOGY STUDENT</p>
+      </header>
+
+      <!-- PROFILE -->
+      <section class="section">
+        <h3>PROFILE</h3>
+
+        <p>
+          นักศึกษาสาขาเทคโนโลยีสารสนเทศ มีความสนใจด้านการพัฒนาซอฟต์แวร์
+          การพัฒนาเว็บไซต์ ปัญญาประดิษฐ์ และการพัฒนาเกม
+          มีพื้นฐานการเขียนโปรแกรมและการใช้เครื่องมือด้านเทคโนโลยี
+          พร้อมเรียนรู้ทักษะใหม่ ๆ และนำความรู้ไปประยุกต์ใช้ในการทำงานจริง
+        </p>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section">
+        <h3>EDUCATION</h3>
+
+        <div class="item">
+          <div class="item-head">
+            <strong>มหาวิทยาลัยราชภัฏอุดรธานี</strong>
+            <span class="date">2567 – ปัจจุบัน</span>
+          </div>
+
+          <div class="sub">
+            คณะวิทยาศาสตร์ · สาขาเทคโนโลยีสารสนเทศ · ชั้นปีที่ 3
+          </div>
         </div>
 
-        <!-- เปลี่ยนชื่อไฟล์รูปให้ตรงกับไฟล์ใน GitHub -->
-        <img
-            class="profile-image"
-            src="profile.jpg"
-            alt="Profile Picture"
-        >
-
-    </header>
-
-    <div class="divider"></div>
-
-    <main class="columns">
-
-        <!-- SIDEBAR -->
-        <aside class="sidebar">
-
-            <section>
-                <h2>ข้อมูลติดต่อ</h2>
-
-                <div class="contact">
-                    <strong>MAIL</strong>
-                    amonkikuio@gmail.com
-                </div>
-
-                <div class="contact">
-                    <strong>GIT</strong>
-                    <a href="https://github.com/amonkung" target="_blank">
-                        github.com/amonkung
-                    </a>
-                </div>
-
-                <div class="contact">
-                    <strong>FB</strong>
-                    <a href="https://www.facebook.com/amonkung.tohighway/"
-                       target="_blank">
-                        Facebook Profile
-                    </a>
-                </div>
-            </section>
-
-            <section>
-                <h2>ทักษะทางเทคนิค</h2>
-
-                <div class="skill-label">Programming</div>
-
-                <div class="tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">Java</span>
-                    <span class="tag">HTML</span>
-                    <span class="tag">CSS</span>
-                    <span class="tag">JavaScript</span>
-                    <span class="tag">C</span>
-                </div>
-
-                <div class="skill-label">AI &amp; Data</div>
-
-                <div class="tags">
-                    <span class="tag">TensorFlow</span>
-                    <span class="tag">scikit-learn</span>
-                    <span class="tag">Power BI</span>
-                    <span class="tag">SQL</span>
-                </div>
-
-                <div class="skill-label">Tools</div>
-
-                <div class="tags">
-                    <span class="tag">Git</span>
-                    <span class="tag">VS Code</span>
-                    <span class="tag">Figma</span>
-                </div>
-            </section>
-
-            <section>
-                <h2>ทักษะทั่วไป</h2>
-
-                <ul>
-                    <li>การสื่อสารและทำงานเป็นทีม</li>
-                    <li>การแก้ไขปัญหา</li>
-                    <li>การเรียนรู้ด้วยตนเอง</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>ความสนใจในสายงาน</h2>
-
-                <span class="pill">AI Engineer</span>
-                <span class="pill">Web Developer</span>
-                <span class="pill">Game Developer</span>
-            </section>
-
-            <section>
-                <h2>GitHub Repository</h2>
-
-                <div class="qr-box">
-
-                    <img
-                        class="qr-code"
-                        src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fgithub.com%2Famonkung%2Fyorn-is-kai"
-                        alt="GitHub QR Code"
-                    >
-
-                    <div class="qr-text">
-                        <strong>สแกนเพื่อเข้าชมผลงาน</strong>
-                        github.com/amonkung/yorn-is-kai
-                    </div>
-
-                </div>
-            </section>
-
-        </aside>
-
-        <!-- MAIN CONTENT -->
-        <div class="content">
-
-            <section>
-                <h2>ประวัติการศึกษา</h2>
-
-                <div class="item">
-                    <strong>มหาวิทยาลัยราชภัฏอุดรธานี</strong>
-
-                    <div class="meta">
-                        คณะวิทยาศาสตร์ · สาขาเทคโนโลยีสารสนเทศ
-                    </div>
-
-                    <div class="meta">
-                        พ.ศ. 2567 – ปัจจุบัน · ชั้นปีที่ 3
-                    </div>
-                </div>
-
-                <div class="item">
-                    <strong>ประวัติการศึกษาก่อนระดับมหาวิทยาลัย</strong>
-
-                    <div class="meta">
-                        โรงเรียนอุดรพิชัยรักษ์พิทยา
-                    </div>
-
-                    <div class="meta">
-                        โรงเรียนราชวินิตบางเขน
-                    </div>
-
-                    <div class="meta">
-                        โรงเรียนเล็กโกเมศอนุศรณ์
-                    </div>
-                </div>
-            </section>
-
-            <section>
-                <h2>กิจกรรมและประสบการณ์</h2>
-
-                <div class="item">
-                    <strong>กิจกรรมและการแข่งขัน</strong>
-
-                    <ul>
-                        <li>เข้าร่วมอบรมเกี่ยวกับระบบเครือข่าย (Network)</li>
-                        <li>เข้าร่วมกิจกรรม Open House</li>
-                        <li>เข้าร่วมการแข่งขันเกม Arena of Valor (AoV)</li>
-                        <li>เข้าร่วมการแข่งขันการ์ดเกม</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section>
-                <h2>ผลงานและโปรเจกต์</h2>
-
-                <div class="item">
-                    <strong>Personal Website</strong>
-
-                    <p>
-                        พัฒนาเว็บไซต์ส่วนตัวเพื่อรวบรวมข้อมูลแนะนำตัว
-                        ทักษะ และผลงาน โดยใช้ HTML และ CSS
-                    </p>
-                </div>
-
-                <div class="item">
-                    <strong>GitHub Project</strong>
-
-                    <p>
-                        รวบรวมตัวอย่างโค้ดและโปรเจกต์ที่พัฒนาด้วยตนเอง
-                        สามารถเข้าชม Repository ผ่าน QR Code
-                        หรือ URL ในแถบด้านซ้าย
-                    </p>
-
-                    <a href="https://github.com/amonkung/yorn-is-kai"
-                       target="_blank">
-                        github.com/amonkung/yorn-is-kai
-                    </a>
-                </div>
-            </section>
-
-            <section>
-                <h2>เป้าหมายในการทำงาน</h2>
-
-                <p>
-                    มุ่งพัฒนาความรู้และทักษะด้านเทคโนโลยีสารสนเทศ
-                    เรียนรู้การทำงานจริง และนำความรู้ด้านการเขียนโปรแกรม
-                    ไปสร้างสรรค์ซอฟต์แวร์ที่มีประโยชน์
-                    โดยสนใจเติบโตในสายงาน AI, Web และ Game Development
-                </p>
-            </section>
-
+        <div class="item">
+          <strong>โรงเรียนอุดรพิชัยรักษ์พิทยา</strong>
         </div>
 
-    </main>
+        <div class="item">
+          <strong>โรงเรียนราชวินิตบางเขน</strong>
+        </div>
 
-    <footer class="footer">
-        <span>CHONRAWAT THONGYOOLERT</span>
-        <span>UDON THANI RAJABHAT UNIVERSITY</span>
-    </footer>
+        <div class="item">
+          <strong>โรงเรียนเล็กโกเมศอนุศรณ์</strong>
+        </div>
+      </section>
 
-</div>
+      <!-- PROJECTS -->
+      <section class="section">
+        <h3>PROJECTS</h3>
 
-<button class="print-button" onclick="window.print()">
-    พิมพ์ / บันทึกเป็น PDF
-</button>
+        <div class="item">
+          <div class="item-head">
+            <strong>Personal Website</strong>
+          </div>
+
+          <p class="sub">
+            พัฒนาเว็บไซต์ส่วนตัวเพื่อรวบรวมและนำเสนอข้อมูล
+            รวมถึงทักษะและผลงาน
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <strong>GitHub Project</strong>
+          </div>
+
+          <p class="sub">
+            <a
+              class="project-link"
+              href="https://github.com/amonkung/yorn-is-kai"
+              target="_blank">
+              github.com/amonkung/yorn-is-kai
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ACTIVITIES -->
+      <section class="section">
+        <h3>ACTIVITIES</h3>
+
+        <ul>
+          <li>เข้าร่วมการอบรมด้าน Network</li>
+          <li>เข้าร่วมกิจกรรม Open House</li>
+          <li>เข้าร่วมการแข่งขันเกม Arena of Valor (AoV)</li>
+          <li>เข้าร่วมกิจกรรมการแข่งขันการ์ดเกม</li>
+        </ul>
+      </section>
+
+      <!-- CAREER OBJECTIVE -->
+      <section class="section">
+        <h3>CAREER OBJECTIVE</h3>
+
+        <div class="tagline">
+          มุ่งพัฒนาความรู้และประสบการณ์ด้านเทคโนโลยีสารสนเทศ
+          เพื่อนำไปต่อยอดสู่อาชีพด้านการพัฒนาซอฟต์แวร์
+          การพัฒนาเว็บไซต์ ปัญญาประดิษฐ์ หรือการพัฒนาเกม
+        </div>
+      </section>
+
+    </section>
+  </main>
 
 </body>
 </html>
